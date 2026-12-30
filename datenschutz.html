@@ -27,9 +27,11 @@
 </header>
 
 <div class="kasten">
-  <p><strong>Kurz gesagt:</strong> Deine Trainingsdaten bleiben auf deinem Gerät.
-  Ich bekomme nichts davon zu sehen. Es gibt keine Werbung, keine Auswertung und
-  keine Weitergabe an Dritte.</p>
+  <p><strong>Kurz gesagt:</strong> Dein Training, dein Körper, deine Fotos und dein
+  Ernährungstagebuch bleiben auf deinem Gerät. Ich bekomme davon nichts zu sehen.
+  Es gibt keine Werbung, kein Tracking und kein Konto. Nach draußen geht nur, was
+  weiter unten einzeln steht, zum Beispiel ein Barcode, wenn du ein Lebensmittel
+  suchst.</p>
 </div>
 
 <h2>Wer verantwortlich ist</h2>
@@ -38,25 +40,53 @@
 <p>Strong Snorbs ist ein privates Projekt ohne kommerziellen Zweck.</p>
 
 <h2>Was die App speichert</h2>
-<p>Alles, was du einträgst, liegt ausschließlich im Speicher deines Gerätes:</p>
+<p>Alles, was du einträgst, liegt im Speicher deines Gerätes:</p>
 <ul>
-  <li>Trainingspläne, Übungen, Sätze, Gewichte und Wiederholungen</li>
-  <li>Notizen und Geräteeinstellungen, die du zu einzelnen Übungen hinterlegst</li>
-  <li>Dein Körpergewicht und deine Körpermasse, wenn du sie einträgst</li>
-  <li>Deine Schritte, wenn du den Schrittzähler erlaubst</li>
+  <li>Trainingspläne, Übungen, Sätze, Gewichte, Wiederholungen und dein Verlauf</li>
+  <li>Notizen, Journal, Beschwerden und Geräteeinstellungen</li>
+  <li>Dein Steckbrief (zum Beispiel Alter, Größe, Ziel), Körpergewicht und Maße</li>
+  <li>Dein Ernährungsprofil samt Unverträglichkeiten, Tagebuch, Essensplan und
+      Einkaufsliste</li>
+  <li>Schritte und, wenn du es erlaubst, Werte aus Health Connect (siehe unten)</li>
   <li>Fortschrittsfotos, wenn du welche aufnimmst. Sie liegen verschlüsselt im
       App-Speicher und lassen sich nur nach Entsperren des Gerätes ansehen</li>
   <li>Ein Profilbild, wenn du eines auswählst</li>
 </ul>
-<p>Diese Daten verlassen dein Gerät nicht von allein. Es gibt keinen Server, auf den
-sie übertragen werden, und keinen Zugriff durch mich.</p>
+<p>Für diese Daten gibt es keinen Server und keinen Zugriff durch mich. Sie verlassen
+dein Gerät nur über eine Sicherung, einen Export oder das Teilen, wenn du das selbst
+auslöst oder einschaltest, und über die Gerätesicherung von Android.</p>
+
+<h2>Was das Gerät verlässt und wann</h2>
+<ul>
+  <li><strong>Lebensmittel suchen oder scannen.</strong> Das Suchwort oder die
+      Barcodenummer geht an <strong>Open Food Facts</strong> (Frankreich). Kennt
+      die Datenbank einen Barcode nicht, fragt die App bei
+      <strong>UPCitemdb</strong> (USA) nach dem Produktnamen.</li>
+  <li><strong>Community-Lebensmittel.</strong> Findet sich dort nichts Vollständiges,
+      fragt die App den Community-Server von StrongSnorbs, ebenfalls nur mit Suchwort
+      oder Barcode und Land. Hast du solche Lebensmittel übernommen, sieht sie
+      höchstens einmal am Tag nach Korrekturen. Abschalten geht unter Mehr ›
+      Ernährung › Community.</li>
+  <li><strong>Einkaufsliste an Bring!</strong> Nur wenn du auf den Knopf tippst, gehen
+      die Artikel mit Mengen an Bring! Labs (Schweiz).</li>
+  <li><strong>Sicherung in dein Google Drive.</strong> Nur wenn du sie einschaltest.</li>
+  <li><strong>Suche nach einer neuen Version.</strong> Die App ruft dafür eine kleine
+      Datei bei GitHub ab. Über dich wird dabei nichts mitgeschickt.</li>
+  <li><strong>Videos und Websuche zu einer Übung.</strong> Diese Knöpfe öffnen
+      YouTube, Google oder Instagram außerhalb der App, mit dem Namen der Übung.</li>
+</ul>
+<p>Bei jeder dieser Verbindungen sieht der Anbieter technisch bedingt deine
+IP-Adresse. Es gelten dann seine eigenen Datenschutzregeln. Trainings-, Körper- und
+Tagebuchdaten werden bei keiner dieser Anfragen mitgeschickt; die einzige Ausnahme
+ist die Sicherungsdatei in deinem eigenen Drive.</p>
 
 <h2>Was die App nicht tut</h2>
 <ul>
   <li>Keine Werbung und keine Werbenetzwerke</li>
-  <li>Keine Analyse- oder Absturzberichte</li>
-  <li>Keine Standortdaten, keine Kontakte, kein Adressbuch</li>
-  <li>Keine Weitergabe oder kein Verkauf von Daten an Dritte</li>
+  <li>Keine eigenen Analyse- oder Absturzberichte (zu Googles Texterkennung siehe
+      „Kamera“)</li>
+  <li>Keine Standortdaten und keine Laufstrecken, keine Kontakte, kein Adressbuch</li>
+  <li>Kein Verkauf von Daten</li>
   <li>Kein Konto und keine Anmeldung, um die App zu benutzen</li>
 </ul>
 
@@ -70,36 +100,77 @@ sie übertragen werden, und keinen Zugriff durch mich.</p>
   <li><strong>Körperliche Aktivität</strong> für den Schrittzähler, den dein Handy
       ohnehin führt. Die App liest ihn nur ab. Lehnst du ab, bleibt die
       Schritteanzeige leer und sonst ändert sich nichts.</li>
-  <li><strong>Internet</strong> für zwei Dinge, die beide freiwillig sind: die
-      Sicherung in dein Google Drive und die Suche nach einer neueren Version der
-      App. Lässt du beides aus, verbindet sich die App nicht nach draußen.</li>
+  <li><strong>Internet</strong> für die Verbindungen, die oben einzeln stehen. Das
+      Training selbst funktioniert ohne Netz.</li>
+  <li><strong>Kamera</strong> für Barcodes, Nährwerttabellen und Fortschrittsfotos.
+      Gefragt wirst du erst, wenn du eine dieser Funktionen öffnest. Barcodes und
+      Nährwerttabellen liest die App auf dem Gerät; diese Bilder werden weder
+      hochgeladen noch gespeichert. Dafür nutzt sie <strong>ML Kit</strong> von Google.
+      Google kann dabei technische Nutzungsdaten wie Gerätemodell, Leistung und
+      Fehler erheben, aber keine Bilder und keine erkannten Texte. Näheres steht in
+      den <a href="https://developers.google.com/ml-kit/terms">Bedingungen von ML Kit</a>.</li>
   <li><strong>Apps installieren</strong>, damit ein gefundenes Update sich nach
       deiner Bestätigung selbst einspielen kann. Angefordert wird das erst in dem
       Moment, in dem du auf Installieren tippst.</li>
 </ul>
-<p>Die App fordert keinen Zugriff auf Speicher, Kamera, Mikrofon oder Standort an.
-Wenn du ein Profilbild auswählst, öffnet sich die Bildauswahl von Android, und die
-App bekommt genau dieses eine Bild und keinen Zugriff auf deine Galerie.</p>
+<p>Die App fordert keinen Zugriff auf Mikrofon, Standort oder deine Galerie an. Wenn
+du ein Bild auswählst, öffnet sich die Bildauswahl von Android, und die App bekommt
+genau dieses eine Bild.</p>
 
 <h2>Health Connect</h2>
-<p>Ab Android 14 kann sich die App mit <strong>Health Connect</strong> verbinden,
-dem Gesundheitsspeicher, der im System eingebaut ist. Das ist freiwillig und
-standardmäßig aus. Erst wenn du im Profil unter „Verbundene Apps“ darauf tippst,
-fragt Android dich nach der Erlaubnis, und zwar einzeln je Datensorte.</p>
+<p>Die App kann sich mit <strong>Health Connect</strong> verbinden, dem
+Gesundheitsspeicher von Android. Das ist freiwillig und ab Werk aus. Android fragt
+dich nach der Erlaubnis, einzeln je Datensorte.</p>
 <ul>
-  <li><strong>Lesen</strong> kann die App dein Gewicht, deine Körpergröße und deine
-      Schritte. Geholt wird nichts von allein, sondern nur, wenn du auf den
-      entsprechenden Knopf drückst. Vorhandene eigene Einträge werden dabei nicht
-      überschrieben.</li>
-  <li><strong>Schreiben</strong> kann die App dein Gewicht, wenn du es einträgst,
-      und nach einer beendeten Einheit den Zeitblock, also dass und wie lange du
-      trainiert hast. Letzteres ist ein eigener Schalter und ab Werk aus. Die
-      einzelnen Sätze mit Gewicht und Wiederholungen werden nie hinausgeschrieben.</li>
+  <li><strong>Lesen:</strong> Gewicht, Körpergröße und Schritte. Getrennt davon und
+      nur, wenn du es dort einschaltest: Schlaf, Ruhepuls und Herzfrequenzvariabilität
+      für die Erholung sowie Trainingseinheiten, Strecke und Herzfrequenz für die
+      Ausdauer. Gelesen werden Werte, keine Routen und keine Orte.</li>
+  <li><strong>Wann:</strong> Nach deiner Erlaubnis holt die App neue Werte selbst,
+      beim Öffnen, abends und in dem Abstand, den du einstellst. Dafür kann sie um
+      Zugriff im Hintergrund und auf Werte bitten, die älter als 30 Tage sind. Eigene
+      Einträge werden dabei nicht überschrieben.</li>
+  <li><strong>Schreiben:</strong> dein Gewicht, wenn du es einträgst, und nach einer
+      Einheit den Zeitblock, also dass und wie lange du trainiert hast. Letzteres ist
+      ein eigener Schalter und ab Werk aus. Einzelne Sätze werden nie
+      hinausgeschrieben.</li>
 </ul>
+<p>Die Werte dienen nur dazu, dir in der App Verlauf, Ziele und Hinweise zu zeigen. Sie
+werden nicht für Werbung verwendet und nicht weitergegeben.</p>
 <p>Health Connect liegt auf deinem Gerät. Diese Daten gehen dabei weder an mich noch
-an einen Server. Welche Apps dort lesen und schreiben dürfen, siehst und änderst du
+an einen Server von mir. Welche Apps dort lesen und schreiben dürfen, siehst und änderst du
 jederzeit in den Android-Einstellungen unter Health Connect, unabhängig von dieser
 App.</p>
+
+<h2>Lebensmittel mit anderen teilen</h2>
+<p>Eigene Lebensmittel bleiben privat. Nur wenn du bei einem Lebensmittel ausdrücklich
+„Jetzt teilen“ wählst, geht es an den Community-Server. Die Vorschau zeigt dir vorher
+jede Angabe: Name, Marke, Barcode, Land, Sprache, Packung, Portion, Nährwerte, Art der
+Erfassung, App-Version und Tag. Bestätigst oder meldest du ein fremdes Lebensmittel,
+geht dessen Kennung und gegebenenfalls der Grund hinaus. Fotos werden nie
+hochgeladen.</p>
+<ul>
+  <li><strong>Wer du bist, erfährt der Server nicht.</strong> Er speichert statt eines
+      Namens eine zufällige Kennung (den Hash eines Schlüssels, der auf deinem Gerät
+      entsteht).</li>
+  <li><strong>Schutz vor Missbrauch:</strong> Aus deiner IP-Adresse wird ein
+      verschlüsselter, gekürzter Prüfwert gebildet. Er wird nach rund 26 Stunden
+      gelöscht, bei einer neuen Kennung spätestens am fünften Tag. Die IP-Adresse
+      selbst wird nicht gespeichert.</li>
+  <li><strong>Löschen:</strong> Unter Mehr › Ernährung › Community kannst du einzelne
+      Beiträge zurückziehen oder alle löschen. Haben andere dieselben Werte bestätigt,
+      bleiben die reinen Packungsangaben ohne Bezug zu dir stehen. Tu das vor einem
+      Gerätewechsel, denn der Schlüssel zieht nicht mit um. Danach hilft eine E-Mail an
+      mich.</li>
+  <li><strong>Technik:</strong> Der Server läuft bei Cloudflare (Cloudflare Inc., 101
+      Townsend St, San Francisco, CA 94107, USA), die Datenbank liegt in Westeuropa.
+      Cloudflare verarbeitet beim Aufruf Verbindungsdaten wie deine IP-Adresse, auch
+      außerhalb der EU.</li>
+</ul>
+<p>Grundlage für das Teilen ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die du
+durch Zurückziehen jederzeit widerrufen kannst. Grundlage für die Suche und den Schutz
+vor Missbrauch ist das berechtigte Interesse an einem funktionierenden, nicht
+manipulierten Dienst (Art. 6 Abs. 1 lit. f DSGVO).</p>
 
 <h2>Sicherung in deinem Google Drive</h2>
 <p>Du kannst dich freiwillig mit deinem Google-Konto anmelden, damit die App eine
@@ -130,14 +201,16 @@ Näheres in der
 <a href="https://docs.github.com/site-policy/privacy-policies/github-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
 
 <h2>Deine Rechte</h2>
-<p>Da ich keine personenbezogenen Daten von dir erhebe oder speichere, gibt es bei
-mir auch nichts, worüber ich Auskunft geben oder was ich löschen könnte. Deine
-Trainingsdaten löschst du, indem du sie in der App löschst oder die App
-deinstallierst. Für Daten in deinem Google-Konto ist Google die richtige Adresse.</p>
-<p>Wenn du trotzdem eine Frage hast, schreib mir einfach:
-<a href="mailto:alextho2303@gmail.com">alextho2303@gmail.com</a>.</p>
+<p>Deine Daten auf dem Gerät löschst du selbst: einzeln in der App, komplett unter Mehr ›
+Profil › Name und Profil oder indem du die App deinstallierst. Für Daten in deinem
+Google-Konto ist Google die richtige Adresse.</p>
+<p>Für das, was auf dem Community-Server zu deiner Kennung liegt, hast du das Recht auf
+Auskunft, Berichtigung, Löschung, Einschränkung, Übertragbarkeit und Widerspruch. Das
+meiste geht direkt in der App. Schreib mir sonst einfach:
+<a href="mailto:alextho2303@gmail.com">alextho2303@gmail.com</a>. Du kannst dich auch
+bei einer Datenschutz-Aufsichtsbehörde beschweren.</p>
 
-<p class="stand">Stand: 19. September 2026</p>
+<p class="stand">Stand: 30. Dezember 2026</p>
 
 <nav>
   <a href="index.html">Startseite</a>
